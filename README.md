@@ -497,3 +497,9 @@ compatibility with a game the player owns.
 
 **Found a bug or a wrong dimension?** Open an issue - a face size that disagrees with the game is
 treated as a bug in this tool, not as a preference.
+
+---
+
+If this work is useful, you can support it on Ko-fi: https://ko-fi.com/sebsilent
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-support-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/sebsilent)

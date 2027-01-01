@@ -1,3 +1,5 @@
+**English** | [简体中文](README.zh-CN.md) | [Español](README.es.md)
+
 # Heartopia Painting Tool - Multiplayer Pixel Art Studio
 
 **A free, open-source heartopia custom design tool for painting canvases, clothing and furniture
